@@ -451,21 +451,6 @@
       "note": ""
     },
     {
-      "id": 31,
-      "country": {
-        "EN": "Austria",
-        "DE": "Österreich",
-        "IT": "Austria",
-        "FR": "Autriche",
-        "CZ": "Rakousko",
-        "SI": "Avstrija"
-      },
-      "skiResort": "Hinterstoder",
-      "startDate": "2026-12-08",
-      "endDate": "",
-      "note": ""
-    },
-    {
       "id": 32,
       "country": {
         "EN": "Austria",
