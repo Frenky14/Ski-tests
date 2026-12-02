@@ -776,7 +776,7 @@
         "SI": "Finska"
       },
       "skiResort": "Sappee",
-      "startDate": "2027-01-31",
+      "startDate": "2027-01-30",
       "endDate": "",
       "note": "https://www.sappee.fi/ | Ski.fi"
     },
@@ -821,7 +821,7 @@
         "SI": "Finska"
       },
       "skiResort": "Ounasvaara",
-      "startDate": "TBD",
+      "startDate": "2026-11-28",
       "endDate": "",
       "note": "https://ounasvaara.fi/"
     },
@@ -836,7 +836,7 @@
         "SI": "Finska"
       },
       "skiResort": "Koli",
-      "startDate": "TBD",
+      "startDate": "2027-01-02",
       "endDate": "",
       "note": "https://www.koli.fi/"
     },
@@ -851,7 +851,7 @@
         "SI": "Finska"
       },
       "skiResort": "Koli",
-      "startDate": "TBD",
+      "startDate": "2027-01-03",
       "endDate": "",
       "note": "https://www.koli.fi/"
     },
@@ -866,7 +866,7 @@
         "SI": "Finska"
       },
       "skiResort": "Messilä",
-      "startDate": "TBD",
+      "startDate": "2027-01-09",
       "endDate": "",
       "note": "https://messila.fi/laskettelukeskus/ | Scandinavian Outdoor"
     },
@@ -896,7 +896,7 @@
         "SI": "Finska"
       },
       "skiResort": "Himos",
-      "startDate": "TBD",
+      "startDate": "2027-02-20",
       "endDate": "",
       "note": "https://himos.fi/"
     },
@@ -911,9 +911,69 @@
         "SI": "Finska"
       },
       "skiResort": "Himos",
-      "startDate": "TBD",
+      "startDate": "2027-02-21",
       "endDate": "",
       "note": "https://himos.fi/"
+    },
+    {
+      "id": 70,
+      "country": {
+        "EN": "Finland",
+        "DE": "Finnland",
+        "IT": "Finlandia",
+        "FR": "Finlande",
+        "CZ": "Finsko",
+        "SI": "Finska"
+      },
+      "skiResort": "Ylläsjärvi",
+      "startDate": "2026-12-05",
+      "endDate": "",
+      "note": "https://ski.yllas.fi/rinteet-ja-hissit/yllaksen-rinteet/yllasjarvi/"
+    },
+    {
+      "id": 71,
+      "country": {
+        "EN": "Finland",
+        "DE": "Finnland",
+        "IT": "Finlandia",
+        "FR": "Finlande",
+        "CZ": "Finsko",
+        "SI": "Finska"
+      },
+      "skiResort": "Vihti",
+      "startDate": "2026-12-12",
+      "endDate": "",
+      "note": "https://www.vihtiski.fi/ | Ski Garage"
+    },
+    {
+      "id": 72,
+      "country": {
+        "EN": "Finland",
+        "DE": "Finnland",
+        "IT": "Finlandia",
+        "FR": "Finlande",
+        "CZ": "Finsko",
+        "SI": "Finska"
+      },
+      "skiResort": "Ellivuori",
+      "startDate": "2027-01-23",
+      "endDate": "",
+      "note": "https://ellivuori.fi/ | Scandinavian Outdoor"
+    },
+    {
+      "id": 73,
+      "country": {
+        "EN": "Finland",
+        "DE": "Finnland",
+        "IT": "Finlandia",
+        "FR": "Finlande",
+        "CZ": "Finsko",
+        "SI": "Finska"
+      },
+      "skiResort": "Mustavaara",
+      "startDate": "2027-02-09",
+      "endDate": "",
+      "note": "https://mustavaara.fi/"
     },
     {
       "id": 63,
