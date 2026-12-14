@@ -511,21 +511,6 @@
       "note": ""
     },
     {
-      "id": 36,
-      "country": {
-        "EN": "Slovenia",
-        "DE": "Slowenien",
-        "IT": "Slovenia",
-        "FR": "Slovénie",
-        "CZ": "Slovinsko",
-        "SI": "Slovenija"
-      },
-      "skiResort": "Intersport Bernik – Kr. Gora",
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "note": "Ski testi Slovenske distribucije"
-    },
-    {
       "id": 37,
       "country": {
         "EN": "Austria",
